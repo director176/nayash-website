@@ -18,6 +18,8 @@ header{position:fixed;z-index:8;left:0;right:0;top:0;display:flex;justify-conten
 header>*{pointer-events:auto}.lite header{color:var(--ink)}.up header{transform:translateY(-90px)}
 .lg{display:block;width:118px;position:relative}.lg img{display:block;width:100%;height:auto;transition:opacity .35s}.lg .k{position:absolute;inset:0;opacity:0}.lite .lg .k{opacity:1}.lite .lg .w_{opacity:0}.mw .mn{color:#fff}
 .lite.scr header::before{content:"";position:absolute;inset:0 0 -24px;background:linear-gradient(rgba(244,242,239,.985) 78%,rgba(244,242,239,0));z-index:-1}
+/* the team's sign-in, as on the first website */
+.li{margin-left:auto;margin-right:6px;height:44px;display:flex;align-items:center;color:#fff;text-decoration:none;font:500 15px/1 var(--gm)}.li span{background:#c9252c;padding:9px 13px 10px;border-radius:2px;transition:background .2s}.li:hover span{background:#922527}.li:focus-visible{outline:2px solid #ffcf9a;outline-offset:1px}
 .mn{height:44px;padding:0 8px;background:none;border:0;color:inherit;font:500 16px/1 var(--gm);cursor:pointer}
 nav{position:fixed;inset:0;z-index:7;background:linear-gradient(rgba(28,19,17,.994),rgba(15,11,11,.996));opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s;overflow:auto;overscroll-behavior:contain}
 .nav nav{opacity:1;visibility:visible;transition:opacity .3s}.nav header{color:#fff;transform:none}.nav .lg .k{opacity:0!important}.nav .lg .w_{opacity:1!important}.nav header::before{display:none}
@@ -234,3 +236,6 @@ html:not(.on):not(.flat) #home>section:not(.op) .in{visibility:hidden}
 .bk em{display:block;font:500 17px/1.3 var(--gm);margin-top:7px;color:#ffe6cb}.bk em+span{margin-top:6px}
 .ftop{display:grid;gap:26px}.fsm{font:500 clamp(27px,7.4vw,46px)/1.1 var(--gm);letter-spacing:-.022em;color:#fff;max-width:11em;text-wrap:balance;margin:0}@media (min-width:900px){.ftop{grid-template-columns:1fr auto;align-items:start;gap:60px}.fsm{text-align:right;font-size:clamp(34px,3.4vw,54px)}}
 [lang=mr] .fsm,[lang=hi] .fsm,[lang=mr] .pls b,[lang=hi] .pls b{line-height:1.26;letter-spacing:0}
+
+/* on wide screens the words pass under the logo beside the building: a strip of wall behind the logo only */
+@media(min-aspect-ratio:1/1){html.lite:not(.scr):not(.mw):not(.flat) header::before{content:"";position:absolute;inset:0 0 -24px;z-index:-1;background:linear-gradient(#f4f2ef 78%,rgba(244,242,239,0));-webkit-mask-image:linear-gradient(to right,#000 38%,transparent 54%);mask-image:linear-gradient(to right,#000 38%,transparent 54%)}html.lite:not(.scr):not(.mw):not(.flat):not(.nav) .mn{background:rgba(244,242,239,.94);border-radius:2px;height:34px;padding:0 12px}}
